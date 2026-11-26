@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto — Torres Aladas</title>
+<meta name="description" content="Fale connosco. Torres Aladas na Madeira — assistência técnica, compra de equipamento STILL e resposta rápida.">
+<link rel="canonical" href="https://torresaladas.pt/contacto.html">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/contacto.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo" aria-label="Torres Aladas, início">
+      <img src="assets/img/marca/logo-torres-aladas.jpeg" alt="" class="mark">
+      <span class="word">Torres <span>Aladas</span></span>
+    </a>
+
+    <nav class="nav-links" id="menu" aria-label="Navegação principal">
+   <a href="index.html">Início</a>
+      <a href="empilhadoras.html">empilhadoras</a>
+      <a href="nautica.html">nautica</a>
+      <a href="construcao-civil.html">construçao civil</a>
+     <a href="viaturas.html">viaturas</a>
+        <a href="info.html">quem somos</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" onclick="var m=document.getElementById('menu');var open=m.classList.toggle('open');this.setAttribute('aria-expanded',open)">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+    </button>
+  </div>
+</header>
+
+
+
+<!-- CONTACTO -->
+<section class="band-1">
+  <div class="wrap contact-grid">
+
+    <div class="contact-copy">
+      <h2>Fale connosco <em>diretamente</em>.</h2>
+      <p class="lead">
+        Estamos disponíveis por telefone, email ou presencialmente na nossa instalação no Caniço.
+        A forma mais rápida de obter uma resposta é ligar.
+      </p>
+
+      <div class="contact-cta">
+        <a href="mailto:info@torresaladas.pt?subject=Pedido%20de%20informa%C3%A7%C3%A3o" class="btn btn-o">Enviar email</a>
+        <a href="tel:+351910339503" class="btn btn-ink-o">Ligar agora</a>
+      </div>
+    </div>
+
+    <div class="cinfo">
+
+      <div class="row">
+        <div class="k">Telefone</div>
+        <div class="v"><a href="tel:+351910339503">+351 910 339 503</a></div>
+      </div>
+
+      <div class="row">
+        <div class="k">Email</div>
+        <div class="v"><a href="mailto:info@torresaladas.pt">info@torresaladas.pt</a></div>
+      </div>
+
+      <div class="row">
+        <div class="k">Morada</div>
+        <div class="v">
+          Edifício CI, R. Eng. Abel Vieira, Fracção H<br>
+          Sítio dos Moinhos, 9125-097 Caniço
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="k">Horário</div>
+        <div class="v">Seg–Sex · 09h00–13h00 / 14h00–18h00</div>
+      </div>
+
+      <div class="map-block">
+        <div class="map-label">Localização</div>
+        <div class="map-wrap">
+          <iframe
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="strict-origin-when-cross-origin"
+            title="Localização Torres Aladas no Google Maps"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d349.2818056286246!2d-16.8368265!3d32.6635515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xc60610054e5d985:0xa8e35deded6ca393!2sTorres%20Aladas%20Lda!5e0!3m2!1spt-PT!2spt!4v0000000000">
+          </iframe>
+        </div>
+        <div class="map-cta">
+          <a href="https://www.google.com/maps/place/Torres+Aladas+Lda/@32.6635515,-16.8368265,1108m/data=!3m1!1e3!4m14!1m7!3m6!1s0xc60610054e5d985:0xa8e35deded6ca393!2sTorres+Aladas+Lda!8m2!3d32.6635515!4d-16.8368265!16s%2Fg%2F11mlgy7rbq!3m5!1s0xc60610054e5d985:0xa8e35deded6ca393!8m2!3d32.6635515!4d-16.8368265!16s%2Fg%2F11mlgy7rbq?entry=ttu"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="btn btn-ink-o">
+             Abrir no Google Maps
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-top">
+    <a href="index.html" class="logo">
+      <img src="assets/img/marca/logo-torres-aladas.jpeg" alt="" class="mark">
+      <span class="word">Torres <span>Aladas</span></span>
+    </a>
+    <div>Movimentação inteligente para o seu negócio</div>
+  </div>
+  <div class="wrap foot-bottom">
+    <div class="mono">© <span id="yr"></span> Torres Aladas — Representante oficial STILL</div>
+    <div>Madeira, Portugal · info@torresaladas.pt</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  document.querySelectorAll('#menu a').forEach(function(a){
+    a.addEventListener('click', function(){
+      var m = document.getElementById('menu');
+      m.classList.remove('open');
+      document.querySelector('.nav-toggle').setAttribute('aria-expanded','false');
+    });
+  });
+</script>
+</script>
+</body>
+</html>
